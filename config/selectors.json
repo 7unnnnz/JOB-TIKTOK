@@ -1,0 +1,122 @@
+# TikTok Selectors - Bi-lingual (Vietnamese & English) with data-e2e fallbacks
+{
+  "login": {
+    "avatar_icon": [
+      "[data-e2e='profile-icon']",
+      "img[class*='avatar']",
+      "a[href*='/@']"
+    ],
+    "login_button": [
+      "#header-login-button",
+      "[data-e2e='top-login-button']",
+      "button:has-text('Đăng nhập')",
+      "button:has-text('Log in')"
+    ]
+  },
+  "fyp": {
+    "feed_container": [
+      "[data-e2e='recommend-list-item-container']",
+      "[data-e2e='feed-container']",
+      "div[data-scroll-container]"
+    ],
+    "like_button": [
+      "[data-e2e='like-icon']",
+      "button[aria-label*='like' i]",
+      "button[aria-label*='thích' i]",
+      "span[data-e2e='like-icon']"
+    ],
+    "comment_button": [
+      "[data-e2e='comment-icon']",
+      "button[aria-label*='comment' i]",
+      "button[aria-label*='bình luận' i]"
+    ],
+    "bookmark_button": [
+      "[data-e2e='undefined-icon']",
+      "button[aria-label*='favorite' i]",
+      "button[aria-label*='yêu thích' i]",
+      "button[aria-label*='bookmark' i]"
+    ],
+    "follow_button": [
+      "[data-e2e='feed-follow']",
+      "button:has-text('Follow')",
+      "button:has-text('Follow')",
+      "button:has-text('Theo dõi')"
+    ]
+  },
+  "search": {
+    "search_input": [
+      "input[data-e2e='search-user-input']",
+      "input[type='search']",
+      "input[placeholder*='Search' i]",
+      "input[placeholder*='Tìm kiếm' i]"
+    ],
+    "search_button": [
+      "button[data-e2e='search-box-button']",
+      "button[aria-label*='search' i]"
+    ],
+    "first_result": [
+      "[data-e2e='search_top-item']",
+      "[data-e2e='search-card-container']",
+      "div[class*='DivItemContainer']"
+    ]
+  },
+  "studio_upload": {
+    "file_input": [
+      "input[type='file'][accept*='video']",
+      "input[type='file']",
+      "input[data-e2e='upload-btn']"
+    ],
+    "caption_input": [
+      "[data-e2e='caption-editor']",
+      "div[contenteditable='true']",
+      "div[class*='notranslate'][contenteditable='true']",
+      "textarea[placeholder*='caption' i]"
+    ],
+    "post_button": [
+      "[data-e2e='post_video_button']",
+      "button:has-text('Đăng')",
+      "button:has-text('Post')",
+      "button[class*='btn-post']"
+    ],
+    "upload_progress": [
+      "[data-e2e='upload-progress']",
+      "div[class*='progress-bar']",
+      "span:has-text('%')"
+    ],
+    "copyright_check": [
+      "[data-e2e='copyright-check']",
+      "div:has-text('Kiểm tra bản quyền')",
+      "div:has-text('Copyright check')"
+    ]
+  },
+  "profile_edit": {
+    "edit_profile_button": [
+      "[data-e2e='edit-profile-btn']",
+      "button:has-text('Sửa hồ sơ')",
+      "button:has-text('Edit profile')"
+    ],
+    "avatar_upload_input": [
+      "input[type='file'][accept*='image']"
+    ],
+    "name_input": [
+      "input[placeholder='Tên']",
+      "input[placeholder='Name']",
+      "input[data-e2e='edit-name']"
+    ],
+    "username_input": [
+      "input[placeholder='Tên người dùng']",
+      "input[placeholder='Username']",
+      "input[data-e2e='edit-username']"
+    ],
+    "bio_input": [
+      "textarea[placeholder*='Tiểu sử']",
+      "textarea[placeholder*='Bio']",
+      "textarea[data-e2e='edit-bio']"
+    ],
+    "save_button": [
+      "button:has-text('Lưu')",
+      "button:has-text('Save')",
+      "[data-e2e='edit-profile-save']"
+    ]
+  }
+}
